@@ -1,0 +1,130 @@
+[
+  {
+    "doc_id": "bdfaa68d8984f0dc",
+    "filename": "Attention is all you need.pdf",
+    "created_at": "2026-04-13T04:57:41.950109+00:00",
+    "index_path": "./indexes/faiss/bdfaa68d8984f0dc",
+    "file_hash": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+    "source_path": "./papers/Attention is all you need.pdf"
+  },
+  {
+    "doc_id": "23e3249e9a1e7541",
+    "filename": "Rag.pdf",
+    "created_at": "2026-04-13T04:57:44.326662+00:00",
+    "index_path": "./indexes/faiss/23e3249e9a1e7541",
+    "file_hash": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+    "source_path": "./papers/Rag.pdf"
+  },
+  {
+    "doc_id": "5692a5514787a8c6",
+    "filename": "Transformers.pdf",
+    "created_at": "2026-04-13T04:57:46.443878+00:00",
+    "index_path": "./indexes/faiss/5692a5514787a8c6",
+    "file_hash": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+    "source_path": "./papers/Transformers.pdf"
+  },
+  {
+    "doc_id": "e9a0d3128767db61",
+    "filename": "fine_tunning.pdf",
+    "created_at": "2026-04-13T04:57:49.289862+00:00",
+    "index_path": "./indexes/faiss/e9a0d3128767db61",
+    "file_hash": "e9a0d3128767db616085dc0f4e6e455e672e89af823e8ed1282793682787395a",
+    "source_path": "./papers/fine_tunning.pdf"
+  },
+  {
+    "doc_id": "97fd272f1fdfc186",
+    "filename": "llm.pdf",
+    "created_at": "2026-04-13T04:57:57.997426+00:00",
+    "index_path": "./indexes/faiss/97fd272f1fdfc186",
+    "file_hash": "97fd272f1fdfc18677462d0292f5fbf26ca86b4d1b485c2dba03269b643a0e83",
+    "source_path": "./papers/llm.pdf"
+  },
+  {
+    "doc_id": "ddad15f18232f136",
+    "filename": "https://www.nseindia.com/get-quote/equity/JWL/Jupiter-Wagons-Limited",
+    "created_at": "2026-04-13T05:26:34.523804+00:00",
+    "index_path": "./indexes/faiss/ddad15f18232f136",
+    "file_hash": "ddad15f18232f1364c5a9408b9a290bef4ada17b06012f7e322bd05b35f477e3",
+    "source_path": "https://www.nseindia.com/get-quote/equity/JWL/Jupiter-Wagons-Limited"
+  },
+  {
+    "doc_id": "72cc3136e0b9f793",
+    "filename": "https://www.nseindia.com/market-data/pre-open-market-cm-and-emerge-market",
+    "created_at": "2026-04-13T05:30:59.460664+00:00",
+    "index_path": "./indexes/faiss/72cc3136e0b9f793",
+    "file_hash": "72cc3136e0b9f793bba939423b8f3870bfda64a51d59c42f1a865260ffe0975e",
+    "source_path": "https://www.nseindia.com/market-data/pre-open-market-cm-and-emerge-market"
+  },
+  {
+    "doc_id": "bef6c085dbb2932c",
+    "filename": "https://www.tickertape.in/",
+    "created_at": "2026-04-13T05:33:07.072850+00:00",
+    "index_path": "./indexes/faiss/bef6c085dbb2932c",
+    "file_hash": "bef6c085dbb2932cb3c67e2aa090fe8241c397ed381e629e7b533994f8345a23",
+    "source_path": "https://www.tickertape.in/"
+  },
+  {
+    "doc_id": "9c4d0683a2e0ada1",
+    "filename": "https://www.tickertape.in/stocks/adani-power-ADAN#sentiment",
+    "created_at": "2026-04-13T05:42:58.568202+00:00",
+    "index_path": "./indexes/faiss/9c4d0683a2e0ada1",
+    "file_hash": "9c4d0683a2e0ada17502066a8f9d057643244d19cd024a87c3cc6975b70478da",
+    "source_path": "https://www.tickertape.in/stocks/adani-power-ADAN#sentiment"
+  },
+  {
+    "doc_id": "d7428d3f6c8a50f7",
+    "filename": "https://www.tickertape.in/stocks/adani-power-ADAN#overview",
+    "created_at": "2026-04-13T05:51:37.596385+00:00",
+    "index_path": "./indexes/faiss/d7428d3f6c8a50f7",
+    "file_hash": "d7428d3f6c8a50f717aa1c76a04fdf1e5b1f83bf38633830ca6b12ff30b41a58",
+    "source_path": "https://www.tickertape.in/stocks/adani-power-ADAN#overview"
+  },
+  {
+    "doc_id": "2a737a45cb8d5900",
+    "filename": "https://www.tickertape.in/indices/nifty-50-index-.NSEI",
+    "created_at": "2026-04-13T05:53:13.523601+00:00",
+    "index_path": "./indexes/faiss/2a737a45cb8d5900",
+    "file_hash": "2a737a45cb8d5900ecf2b430a3f6b0b114cb9467b210bd8b3a16d47d1bb37181",
+    "source_path": "https://www.tickertape.in/indices/nifty-50-index-.NSEI"
+  },
+  {
+    "doc_id": "ac57b1895638b8cb",
+    "filename": "https://learnwith.campusx.in/t/u/activeCourses",
+    "created_at": "2026-04-13T05:56:56.591798+00:00",
+    "index_path": "./indexes/faiss/ac57b1895638b8cb",
+    "file_hash": "ac57b1895638b8cb9353e333ffd50527576b4eaaf70528bbd2080d9e978a9c96",
+    "source_path": "https://learnwith.campusx.in/t/u/activeCourses"
+  },
+  {
+    "doc_id": "11e2e4deafcc17ad",
+    "filename": "https://www.youtube.com/watch?v=2GV_ouHBw30&list=PLKnIA16_RmvbYFaaeLY28cWeqV-3vADST&index=1",
+    "created_at": "2026-04-13T05:59:53.623980+00:00",
+    "index_path": "./indexes/faiss/11e2e4deafcc17ad",
+    "file_hash": "11e2e4deafcc17adbe18c51b3702937ec7c7a65eb3266efe2c71f40e0eb77660",
+    "source_path": "https://www.youtube.com/watch?v=2GV_ouHBw30&list=PLKnIA16_RmvbYFaaeLY28cWeqV-3vADST&index=1"
+  },
+  {
+    "doc_id": "fbd5442f14d5a899",
+    "filename": "https://youtu.be/2GV_ouHBw30?si=ZqOEX2BKeYhsaMgv",
+    "created_at": "2026-04-13T06:00:44.508429+00:00",
+    "index_path": "./indexes/faiss/fbd5442f14d5a899",
+    "file_hash": "fbd5442f14d5a899789e7f8083d0524a99bfdc17bfb50e7ca47052022440476b",
+    "source_path": "https://youtu.be/2GV_ouHBw30?si=ZqOEX2BKeYhsaMgv"
+  },
+  {
+    "doc_id": "451b3b4b7f4690db",
+    "filename": "https://www.geeksforgeeks.org/python/python-programming-language-tutorial/",
+    "created_at": "2026-04-13T06:02:15.093882+00:00",
+    "index_path": "./indexes/faiss/451b3b4b7f4690db",
+    "file_hash": "451b3b4b7f4690dbd1caddc08fcd35e3138944ae739ee569b8f02db6efe6a7b4",
+    "source_path": "https://www.geeksforgeeks.org/python/python-programming-language-tutorial/"
+  },
+  {
+    "doc_id": "96b4cbc0ca6e6e2c",
+    "filename": "https://www.geeksforgeeks.org/python/python-functions/",
+    "created_at": "2026-04-13T06:09:45.939875+00:00",
+    "index_path": "./indexes/faiss/96b4cbc0ca6e6e2c",
+    "file_hash": "96b4cbc0ca6e6e2cbc0889a3724b9ed5045fc39c000187cf153365e9ce209048",
+    "source_path": "https://www.geeksforgeeks.org/python/python-functions/"
+  }
+]

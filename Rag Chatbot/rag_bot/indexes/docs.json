@@ -1,0 +1,10 @@
+[
+  {
+    "doc_id": "100680ad546ce6a5",
+    "filename": "https://example.com",
+    "created_at": "2026-04-13T05:01:37.472041+00:00",
+    "index_path": "./indexes/faiss/100680ad546ce6a5",
+    "file_hash": "100680ad546ce6a577f42f52df33b4cfdca756859e664b8d7de329b150d09ce9",
+    "source_path": "https://example.com"
+  }
+]
